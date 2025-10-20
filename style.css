@@ -1,0 +1,79 @@
+:root {
+  --font-family-righteous: "Righteous", sans-serif;
+  --font-weight:500;
+
+  --font-family-Paciffico: "Pacifico", cursive;
+  --font-weight-Paciffico: 500;
+
+  --font-family-PT: "PT Sans Caption", sans-serif;
+  --font-weight-PT: 600;
+}
+body {
+  background-color: #f7ecde;
+}
+
+header h1{
+ font-weight: var(--font-weight-Paciffico);
+ font-family: var(--font-family-Paciffico);
+ font-size: 50px;
+ line-height: 60px;
+ z-index: 3;
+}
+header .background {
+  background-color:#FEC260;
+  height: 36%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+  transition: ease all 0.7s;
+}
+header h1:hover .background{
+ height:70%;
+}
+
+.btn-color {
+  background-color: #d1512d;
+  color: white;
+}
+.btn-color:hover {
+  background-color: #bd4422;
+  color: white;
+}
+.padding {
+  padding: 8px 60px;
+}
+.title {
+  font-family: var(--font-family-righteous);
+  font-weight: var(--font-weight);
+  line-height: 30px;
+  font-size: 25px;
+  /* التدرج اللوني */
+  background: linear-gradient(to right, #40A55B, gold);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* دعم Firefox */
+  background-clip: text;
+  color: transparent;
+}
+.title::before {
+  content: "";
+  display: block;
+  width: 1000px;
+  margin: 0 auto 1.5rem auto;
+  border-bottom: 2px dotted black;
+}
+.form::after {
+  content: "";
+  display: block;
+  width: 1000px;
+  margin: 1.5rem auto auto;
+  border-bottom: 2px dotted black;
+}
+.favorite_sites-form form label{
+  font-family: var(--font-family-PT);
+  font-weight: var(--font-weight-PT);
+  font-size: 16px;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<div id="validationModal"
+    class="modal d-none position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 d-flex justify-content-center align-items-center">
+    <div class="bg-white rounded p-4 shadow" style="max-width: 400px;">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <strong>⚠️ Warning</strong>
+            <button onclick="hideModal()" class="btn btn-close"></button>
+        </div>
+        <p><strong>Site Name or URL is not valid. Please follow the rules below:</strong></p>
+        <ul class="list-unstyled ms-2">
+            <li>🔴 Site name must contain at least 3 characters</li>
+            <li>🔴 Site URL must be a valid one</li>
+        </ul>
+    </div>
+</div>
+
+<body>
+
+    <div class="container-fluid">
+
+        <header class="text-center mt-5 d-flex justify-content-center ">
+            <h1 class="header position-relative">Bookmarker
+                <span class="background position-absolute "></span>
+            </h1>
+
+        </header>
+
+        <section class="favorite_sites-form mt-5   ">
+            <h2 class=" text-center title"><i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites <i
+                    class="fa-solid fa-bookmark"></i></h2>
+            <div class="form w-75 mx-auto mt-5 ">
+                <div class="form-group mb-3 ">
+                    <label for="formGroupExampleInput"><i class="fa-solid fa-book-bookmark"></i> Site
+                        Name</label>
+                    <input type="text" class="form-control p-2 mt-2" id="bookmarkName" placeholder="Bookmark Name" oninput="validateInputs()">
+                </div>
+                <div class="form-group">
+                    <label for="formGroupExampleInput2"><i class="fa-solid fa-link"></i> Site URL</label>
+                    <input type="text" class="form-control p-2 mt-2" id="websiteURL" oninput="validateInputs()" placeholder="Website URL">
+                </div>
+                <div class="button col-12 text-center mt-3 " >
+                    <button type="submit" class="btn btn-color mb-2 padding" onclick="dataRow() ">Submit</button>
+                </div>
+            </div>
+        </section>
+        <section class="table mt-3" id="table">
+            <div class="  p-2 row w-75 justify-content-center align-items-center mx-auto text-center">
+                <table>
+
+
+                    <thead>
+                        <tr>
+                            <th> Index</th>
+                            <th> Website Name</th>
+                            <th> Visit</th>
+                            <th> Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody id="body" class="mb-4 ">
+
+                    </tbody>
+                </table>
+
+            </div>
+        </section>
+    </div>
+
+
+
+
+
+
+
+    <script src="bootstrap/javascript/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
